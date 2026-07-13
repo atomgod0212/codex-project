@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111519"><title>余晖公路 · Open Road</title></head>
+<body>
+  <canvas id="game" aria-label="余晖公路赛车游戏"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="loading" data-loading><div class="loading-mark">OR</div><p>正在铺设公路</p><i></i></div>
+  <main class="intro" data-intro>
+    <div class="intro-rule"></div><p class="eyebrow">OPEN ROAD / 无人公路</p>
+    <h1>把城市<br>留在身后</h1>
+    <p class="lede">没有终点，没有对手。只有引擎、落日，和一条属于你的公路。</p>
+    <button class="start" data-start><span>开始驰骋</span><b>ENTER</b></button>
+    <div class="controls"><span><kbd>WASD</kbd> 驾驶</span><span><kbd>SPACE</kbd> 漂移</span><span><kbd>C</kbd> 视角</span><span><kbd>R</kbd> 复位</span></div>
+  </main>
+  <section class="hud" aria-live="polite">
+    <div class="speed"><strong data-speed>000</strong><span>KM/H</span><i data-gear>N</i></div>
+    <div class="view"><small>CAM</small><span data-camera>追尾</span></div>
+    <div class="minimap"><div class="track"></div><i data-map-dot></i></div>
+    <div class="challenge" data-challenge><small>ACTIVE</small><span>挑战</span><strong data-challenge-value></strong></div>
+  </section>
+  <div class="toast" data-toast></div>
+  <aside class="pause" data-pause><div><p class="eyebrow">PAUSED</p><h2>停在此刻</h2><label>主音量 <input data-volume type="range" min="0" max="1" step="0.05"></label><label>画质 <select data-quality><option value="high">电影</option><option value="low">性能</option></select></label><button data-resume>继续驾驶</button><p>按 ESC 返回公路</p></div></aside>
+  <script type="module" src="/src/main.ts"></script>
+</body></html>

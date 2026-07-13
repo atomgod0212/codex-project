@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>苔境造型 | Moss Atelier</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --mist: oklch(92% 0.018 190);
+      --mist-deep: oklch(78% 0.035 175);
+      --ink: oklch(16% 0.018 145);
+      --soft-ink: oklch(34% 0.025 150);
+      --moss: oklch(46% 0.16 135);
+      --moss-bright: oklch(72% 0.2 132);
+      --lichen: oklch(78% 0.12 112);
+      --amber: oklch(72% 0.13 72);
+      --white: oklch(99% 0 0);
+      --line: color-mix(in oklch, var(--ink), transparent 82%);
+      --shadow: 0 28px 90px color-mix(in oklch, var(--ink), transparent 72%);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--mist);
+    }
+
+    body {
+      min-height: 100dvh;
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 18% 72%, color-mix(in oklch, var(--moss), transparent 74%), transparent 32rem),
+        linear-gradient(180deg, var(--white) 0%, var(--mist) 54%, var(--mist-deep) 100%);
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .site {
+      position: relative;
+      min-height: 100dvh;
+      isolation: isolate;
+      overflow: hidden;
+      --mx: 50%;
+      --my: 54%;
+      --px: 0;
+      --py: 0;
+    }
+
+    .site::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background:
+        linear-gradient(90deg, color-mix(in oklch, var(--white), transparent 28%) 0 1px, transparent 1px),
+        linear-gradient(180deg, color-mix(in oklch, var(--ink), transparent 92%) 0 1px, transparent 1px);
+      background-size: 100% 100%, 100% 16.66%;
+      opacity: 0.28;
+    }
+
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 20;
+      display: grid;
+      grid-template-columns: minmax(120px, 1fr) auto minmax(120px, 1fr);
+      align-items: center;
+      gap: 24px;
+      min-height: 72px;
+      padding: 18px clamp(18px, 4vw, 58px);
+      color: color-mix(in oklch, var(--ink), transparent 12%);
+      background: linear-gradient(180deg, color-mix(in oklch, var(--white), transparent 18%), transparent);
+      backdrop-filter: blur(8px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      width: max-content;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--moss);
+      box-shadow: 0 0 0 6px color-mix(in oklch, var(--moss), transparent 84%);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(22px, 4vw, 54px);
+      font-size: clamp(0.72rem, 0.78vw, 0.86rem);
+      color: color-mix(in oklch, var(--ink), transparent 20%);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 7px 0;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      transform: scaleX(0);
+      transform-origin: left;
+      background: var(--ink);
+      transition: transform 220ms ease;
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .menu-button {
+      justify-self: end;
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--ink);
+      background: color-mix(in oklch, var(--white), transparent 24%);
+    }
+
+    .menu-button span,
+    .menu-button::before,
+    .menu-button::after {
+      content: "";
+      display: block;
+      width: 16px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .menu-button::before {
+      transform: translateY(-5px);
+    }
+
+    .menu-button::after {
+      transform: translateY(5px);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 100dvh;
+      padding: clamp(92px, 13vh, 150px) clamp(18px, 4vw, 58px) clamp(30px, 5vh, 58px);
+      display: grid;
+      grid-template-rows: 1fr auto;
+      align-items: center;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+    }
+
+    .hero-image::before {
+      content: "";
+      position: absolute;
+      inset: -5%;
+      background-image: url("assets/moss-branch-hero.png");
+      background-size: cover;
+      background-position: center;
+      transform:
+        translate3d(calc(var(--px) * -18px), calc(var(--py) * -10px), 0)
+        scale(1.06);
+      transition: transform 160ms ease-out;
+    }
+
+    .hero-image::before {
+      filter: saturate(0.12) contrast(1.08) brightness(1.04) hue-rotate(-18deg);
+    }
+
+    .moss-growth {
+      position: absolute;
+      inset: -5%;
+      z-index: -1;
+      width: 110%;
+      height: 110%;
+      pointer-events: none;
+      transform:
+        translate3d(calc(var(--px) * 22px), calc(var(--py) * 12px), 0)
+        scale(1.01);
+      transition: transform 160ms ease-out;
+      filter: saturate(1.5) contrast(1.1) brightness(1.03);
+    }
+
+    .mist-layer {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, color-mix(in oklch, var(--white), transparent 6%) 0%, transparent 30%, transparent 68%, color-mix(in oklch, var(--ink), transparent 74%) 100%),
+        radial-gradient(ellipse at 52% 20%, color-mix(in oklch, var(--white), transparent 0%) 0 12%, transparent 38%);
+      opacity: 0.72;
+    }
+
+    .rain {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .drop {
+      position: absolute;
+      top: -12vh;
+      left: var(--x);
+      width: 1px;
+      height: var(--h);
+      border-radius: 999px;
+      background: linear-gradient(180deg, transparent, color-mix(in oklch, var(--white), transparent 20%));
+      opacity: var(--o);
+      transform: rotate(calc(-12deg + (var(--px) * 7deg)));
+      animation: rainFall var(--d) linear var(--delay) infinite;
+    }
+
+    .headline {
+      position: relative;
+      z-index: 6;
+      display: grid;
+      justify-items: center;
+      gap: 0;
+      width: min(920px, 100%);
+      margin: 0 auto;
+      text-align: center;
+      transform: translateY(clamp(-18px, -3vh, -8px));
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", "Noto Serif SC", serif;
+      font-size: clamp(3.6rem, 8.8vw, 8.4rem);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 0.88;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+      opacity: 0;
+      transform: translateY(18px);
+      animation: fadeRise 900ms cubic-bezier(0.16, 1, 0.3, 1) 680ms forwards;
+    }
+
+    .specimen {
+      position: relative;
+      z-index: 6;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: clamp(16px, 4vw, 50px);
+      align-items: end;
+      width: 100%;
+      color: color-mix(in oklch, var(--white), transparent 12%);
+    }
+
+    .specimen-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--white), transparent 34%));
+    }
+
+    .specimen-line:last-child {
+      background: linear-gradient(90deg, color-mix(in oklch, var(--white), transparent 34%), transparent);
+    }
+
+    .specimen-meta {
+      display: grid;
+      grid-template-columns: repeat(3, max-content);
+      gap: clamp(18px, 3vw, 38px);
+      align-items: center;
+      padding: 10px 0;
+      font-size: clamp(0.72rem, 0.8vw, 0.86rem);
+      white-space: nowrap;
+    }
+
+    .specimen-intro {
+      grid-column: 1 / -1;
+      max-width: 52ch;
+      margin: 0 auto 6px;
+      color: color-mix(in oklch, var(--white), transparent 18%);
+      font-size: clamp(0.8rem, 0.9vw, 0.94rem);
+      line-height: 1.75;
+      text-align: center;
+      text-wrap: pretty;
+    }
+
+    .specimen-meta b {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--white);
+      font-size: clamp(0.9rem, 1vw, 1.05rem);
+      font-weight: 700;
+    }
+
+    .growth-note {
+      position: absolute;
+      right: clamp(18px, 4vw, 58px);
+      bottom: clamp(110px, 16vh, 190px);
+      z-index: 7;
+      display: grid;
+      gap: 8px;
+      width: min(220px, calc(100% - 36px));
+      color: color-mix(in oklch, var(--white), transparent 6%);
+      text-align: right;
+      opacity: 0;
+      animation: fadeRise 700ms ease 1.6s forwards;
+    }
+
+    .growth-note::before {
+      content: "";
+      justify-self: end;
+      width: 46px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .growth-note strong {
+      font-size: 0.86rem;
+    }
+
+    .growth-note span {
+      color: color-mix(in oklch, var(--white), transparent 26%);
+      font-size: 0.78rem;
+      line-height: 1.65;
+    }
+
+    .scroll-mark {
+      position: absolute;
+      left: 50%;
+      bottom: clamp(104px, 15vh, 160px);
+      z-index: 7;
+      width: 1px;
+      height: 54px;
+      background: color-mix(in oklch, var(--ink), transparent 74%);
+      overflow: hidden;
+    }
+
+    .scroll-mark::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--white);
+      transform: translateY(-100%);
+      animation: scanLine 1.9s ease-in-out infinite;
+    }
+
+    .lower-panel {
+      position: relative;
+      z-index: 8;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.7fr);
+      gap: clamp(24px, 5vw, 74px);
+      align-items: start;
+      padding: clamp(72px, 12vw, 140px) clamp(18px, 4vw, 58px);
+      background: oklch(13% 0.018 150);
+      color: var(--white);
+    }
+
+    .lower-panel h2 {
+      max-width: 11ch;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Noto Serif SC", serif;
+      font-size: clamp(2.6rem, 7vw, 6.4rem);
+      font-style: italic;
+      font-weight: 500;
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+
+    .lower-copy {
+      display: grid;
+      gap: 26px;
+    }
+
+    .lower-copy p {
+      margin: 0;
+      color: color-mix(in oklch, var(--white), transparent 24%);
+      font-size: clamp(0.96rem, 1.2vw, 1.08rem);
+      line-height: 1.85;
+      text-wrap: pretty;
+    }
+
+    .service-list {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid color-mix(in oklch, var(--white), transparent 84%);
+    }
+
+    .service-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid color-mix(in oklch, var(--white), transparent 84%);
+      color: color-mix(in oklch, var(--white), transparent 14%);
+    }
+
+    .service-list span {
+      color: color-mix(in oklch, var(--lichen), transparent 10%);
+    }
+
+    @keyframes fadeRise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes rainFall {
+      to {
+        transform:
+          translate3d(calc(-8vw + (var(--px) * 28px)), 118vh, 0)
+          rotate(calc(-12deg + (var(--px) * 7deg)));
+      }
+    }
+
+    @keyframes scanLine {
+      0% {
+        transform: translateY(-100%);
+      }
+      55%,
+      100% {
+        transform: translateY(100%);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        grid-template-columns: 1fr auto;
+        min-height: 64px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: 100svh;
+      }
+
+      .hero-image::before,
+      .moss-growth {
+        background-position: 64% center;
+      }
+
+      .headline {
+        align-self: start;
+        padding-top: 18vh;
+      }
+
+      h1 {
+        font-size: clamp(3.4rem, 17vw, 5.8rem);
+      }
+
+      .growth-note {
+        display: none;
+      }
+
+      .scroll-mark {
+        display: none;
+      }
+
+      .specimen {
+        grid-template-columns: 1fr;
+      }
+
+      .specimen-line {
+        display: none;
+      }
+
+      .specimen-meta {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        white-space: normal;
+      }
+
+      .specimen-intro {
+        display: none;
+      }
+
+      .lower-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .hero-image::before,
+      .moss-growth {
+        transform: scale(1.06);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="苔境造型首页">
+        <span class="brand-dot" aria-hidden="true"></span>
+        苔境造型
+      </a>
+      <div class="nav-links" aria-label="页面栏目">
+        <a href="#works">Works</a>
+        <a href="#method">Method</a>
+        <a href="#studio">Studio</a>
+      </div>
+      <button class="menu-button" type="button" aria-label="打开菜单">
+        <span aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <main id="top">
+      <section class="hero" aria-label="苔境造型展示首屏">
+        <div class="hero-image" aria-hidden="true"></div>
+        <canvas class="moss-growth" id="mossGrowthCanvas" aria-hidden="true"></canvas>
+        <div class="mist-layer" aria-hidden="true"></div>
+        <div class="rain" id="rainLayer" aria-hidden="true"></div>
+
+        <div class="headline">
+          <h1>Time to style<br>the moss industry</h1>
+        </div>
+
+        <aside class="growth-note" aria-label="动态说明">
+          <strong>移动鼠标唤出苔藓</strong>
+          <span>真实彩色树干层被柔性遮罩即时擦出，鼠标移开后遮罩快速衰减，苔藓随即退回。</span>
+        </aside>
+
+        <div class="scroll-mark" aria-hidden="true"></div>
+
+        <div class="specimen" id="works">
+          <span class="specimen-line" aria-hidden="true"></span>
+          <div class="specimen-meta">
+            <p class="specimen-intro">我们为商业空间、展陈橱窗和私人庭院制作真实苔藓景观，把湿润、安静、会生长的自然秩序放进日常空间。</p>
+            <span><b>Botanical set</b>苔藓、树皮、雾化水汽</span>
+            <span><b>Motion</b>遮罩生长 + 雨线粒子</span>
+            <span><b>Surface</b>品牌展示首屏</span>
+          </div>
+          <span class="specimen-line" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="lower-panel" id="method" aria-label="造景方法">
+        <h2>Living texture, composed slowly.</h2>
+        <div class="lower-copy" id="studio">
+          <p>这个页面先把视频里的关键效果拆成网页能实现的层：灰色树干作为常态，真实彩色层负责苔藓质感，鼠标驱动的 canvas 遮罩负责丝滑显隐，粒子层负责空气感。</p>
+          <ul class="service-list">
+            <li><span>01</span>商业空间苔藓墙与入口装置</li>
+            <li><span>02</span>橱窗、快闪、品牌发布会自然布景</li>
+            <li><span>03</span>庭院与室内微景观视觉方案</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.querySelector('.site');
+      const hero = document.querySelector('.hero');
+      const growthCanvas = document.getElementById('mossGrowthCanvas');
+      const layer = document.getElementById('rainLayer');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const mossImage = new Image();
+      const pointer = {
+        active: false,
+        targetX: 0,
+        targetY: 0,
+        x: 0,
+        y: 0,
+        radius: 0,
+        lastClientX: 0,
+        lastClientY: 0,
+      };
+      let maskCanvas;
+      let maskContext;
+      let branchClipCanvas;
+      let branchClipContext;
+      let growthContext;
+      let canvasWidth = 0;
+      let canvasHeight = 0;
+      let previousFrame = 0;
+
+      function setPointerFromClient(clientX, clientY) {
+        if (!root || !hero) return;
+        const rect = hero.getBoundingClientRect();
+        const x = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        const y = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+        root.style.setProperty('--mx', (x * 100).toFixed(2) + '%');
+        root.style.setProperty('--my', (y * 100).toFixed(2) + '%');
+        root.style.setProperty('--px', (x * 2 - 1).toFixed(3));
+        root.style.setProperty('--py', (y * 2 - 1).toFixed(3));
+      }
+
+      function resizeGrowthCanvas() {
+        if (!growthCanvas || !hero) return;
+        const rect = growthCanvas.getBoundingClientRect();
+        const ratio = Math.min(window.devicePixelRatio || 1, 2);
+        canvasWidth = Math.max(1, Math.round(rect.width * ratio));
+        canvasHeight = Math.max(1, Math.round(rect.height * ratio));
+        growthCanvas.width = canvasWidth;
+        growthCanvas.height = canvasHeight;
+        growthContext = growthCanvas.getContext('2d');
+        maskCanvas = document.createElement('canvas');
+        maskCanvas.width = canvasWidth;
+        maskCanvas.height = canvasHeight;
+        maskContext = maskCanvas.getContext('2d');
+        branchClipCanvas = document.createElement('canvas');
+        branchClipCanvas.width = canvasWidth;
+        branchClipCanvas.height = canvasHeight;
+        branchClipContext = branchClipCanvas.getContext('2d');
+        paintBranchClip();
+      }
+
+      function paintBranchClip() {
+        if (!branchClipContext) return;
+        branchClipContext.clearRect(0, 0, canvasWidth, canvasHeight);
+        branchClipContext.fillStyle = '#fff';
+        branchClipContext.beginPath();
+        for (let x = 0; x <= canvasWidth; x += Math.max(8, canvasWidth / 90)) {
+          const band = branchBandAt(x);
+          if (x === 0) branchClipContext.moveTo(x, band.top);
+          else branchClipContext.lineTo(x, band.top);
+        }
+        for (let x = canvasWidth; x >= 0; x -= Math.max(8, canvasWidth / 90)) {
+          const band = branchBandAt(x);
+          branchClipContext.lineTo(x, band.bottom);
+        }
+        branchClipContext.closePath();
+        branchClipContext.fill();
+      }
+
+      function canvasPointFromClient(clientX, clientY) {
+        const rect = growthCanvas.getBoundingClientRect();
+        return {
+          x: ((clientX - rect.left) / rect.width) * canvasWidth,
+          y: ((clientY - rect.top) / rect.height) * canvasHeight,
+        };
+      }
+
+      function branchBandAt(x) {
+        const nx = Math.max(0, Math.min(1, x / canvasWidth));
+        const top =
+          canvasHeight *
+          (0.82 - 0.36 * nx - 0.12 * nx * nx + Math.sin((nx - 0.12) * Math.PI * 1.2) * 0.035);
+        const thickness = canvasHeight * (0.12 + 0.13 * nx + Math.sin(nx * Math.PI) * 0.055);
+        return {
+          top,
+          bottom: Math.min(canvasHeight * 1.04, top + thickness),
+        };
+      }
+
+      function constrainToBranch(x, y) {
+        if (!canvasWidth || !canvasHeight) return null;
+        const band = branchBandAt(x);
+        const near = canvasHeight * 0.1;
+        if (y < band.top - near || y > band.bottom + near * 0.6) return null;
+        const clampedY = Math.max(band.top + 8, Math.min(band.bottom - 8, y));
+        return { x, y: clampedY };
+      }
+
+      function drawMossImage(context) {
+        const imageRatio = mossImage.naturalWidth / mossImage.naturalHeight;
+        const canvasRatio = canvasWidth / canvasHeight;
+        let width;
+        let height;
+        let x;
+        let y;
+
+        if (imageRatio > canvasRatio) {
+          height = canvasHeight;
+          width = height * imageRatio;
+          x = (canvasWidth - width) / 2;
+          y = 0;
+        } else {
+          width = canvasWidth;
+          height = width / imageRatio;
+          x = 0;
+          y = (canvasHeight - height) / 2;
+        }
+
+        context.drawImage(mossImage, x, y, width, height);
+      }
+
+      function stampOrganicBrush(x, y, radius, intensity) {
+        if (!maskContext || radius <= 1) return;
+        maskContext.save();
+        maskContext.globalCompositeOperation = 'source-over';
+
+        const main = maskContext.createRadialGradient(x, y, 0, x, y, radius);
+        main.addColorStop(0, `rgba(255,255,255,${0.26 * intensity})`);
+        main.addColorStop(0.38, `rgba(255,255,255,${0.22 * intensity})`);
+        main.addColorStop(0.72, `rgba(255,255,255,${0.08 * intensity})`);
+        main.addColorStop(1, 'rgba(255,255,255,0)');
+        maskContext.fillStyle = main;
+        maskContext.beginPath();
+        maskContext.ellipse(x, y, radius * 1.15, radius * 0.58, -0.2, 0, Math.PI * 2);
+        maskContext.fill();
+
+        const flecks = 34;
+        for (let i = 0; i < flecks; i += 1) {
+          const angle = Math.random() * Math.PI * 2;
+          const distance = Math.pow(Math.random(), 0.72) * radius * 0.98;
+          const px = x + Math.cos(angle) * distance;
+          const py = y + Math.sin(angle) * distance * 0.48;
+          const constrained = constrainToBranch(px, py);
+          if (!constrained) continue;
+          const size = radius * (0.025 + Math.random() * 0.07);
+          const dot = maskContext.createRadialGradient(constrained.x, constrained.y, 0, constrained.x, constrained.y, size);
+          dot.addColorStop(0, `rgba(255,255,255,${0.18 * intensity})`);
+          dot.addColorStop(1, 'rgba(255,255,255,0)');
+          maskContext.fillStyle = dot;
+          maskContext.beginPath();
+          maskContext.arc(constrained.x, constrained.y, size, 0, Math.PI * 2);
+          maskContext.fill();
+        }
+
+        maskContext.restore();
+      }
+
+      function renderGrowth() {
+        if (!growthContext || !maskContext || !mossImage.complete) {
+          window.requestAnimationFrame(renderGrowth);
+          return;
+        }
+
+        maskContext.save();
+        maskContext.globalCompositeOperation = 'destination-out';
+        maskContext.fillStyle = pointer.active ? 'rgba(0,0,0,0.16)' : 'rgba(0,0,0,0.32)';
+        maskContext.fillRect(0, 0, canvasWidth, canvasHeight);
+        maskContext.restore();
+
+        const targetRadius = pointer.active ? canvasHeight * 0.145 : 0;
+        pointer.radius += (targetRadius - pointer.radius) * (pointer.active ? 0.18 : 0.34);
+        pointer.x += (pointer.targetX - pointer.x) * 0.34;
+        pointer.y += (pointer.targetY - pointer.y) * 0.34;
+
+        if (pointer.radius > 2) {
+          const branchPoint = constrainToBranch(pointer.x, pointer.y);
+          if (branchPoint) {
+            pointer.y += (branchPoint.y - pointer.y) * 0.42;
+            stampOrganicBrush(branchPoint.x, pointer.y, pointer.radius, pointer.active ? 1 : 0.35);
+          }
+        }
+
+        maskContext.save();
+        maskContext.globalCompositeOperation = 'destination-in';
+        maskContext.drawImage(branchClipCanvas, 0, 0);
+        maskContext.restore();
+
+        growthContext.clearRect(0, 0, canvasWidth, canvasHeight);
+        growthContext.save();
+        drawMossImage(growthContext);
+        growthContext.globalCompositeOperation = 'destination-in';
+        growthContext.drawImage(maskCanvas, 0, 0);
+        growthContext.restore();
+
+        window.requestAnimationFrame(renderGrowth);
+      }
+
+      function bootGrowthCanvas() {
+        if (!growthCanvas || !hero) return;
+        resizeGrowthCanvas();
+        mossImage.src = 'assets/moss-branch-hero.png';
+        mossImage.onload = () => {
+          if (!prefersReducedMotion) window.requestAnimationFrame(renderGrowth);
+          else {
+            maskContext.fillStyle = '#fff';
+            maskContext.fillRect(0, 0, canvasWidth, canvasHeight);
+            drawMossImage(growthContext);
+          }
+        };
+
+        window.addEventListener('resize', () => {
+          resizeGrowthCanvas();
+        });
+      }
+
+      if (hero && !prefersReducedMotion) {
+        let raf = 0;
+        let nextPoint = null;
+        const schedulePointer = (clientX, clientY) => {
+          nextPoint = { clientX, clientY };
+          if (raf) return;
+          raf = window.requestAnimationFrame(() => {
+            raf = 0;
+            if (nextPoint) setPointerFromClient(nextPoint.clientX, nextPoint.clientY);
+          });
+        };
+
+        hero.addEventListener('pointermove', (event) => {
+          schedulePointer(event.clientX, event.clientY);
+          if (!growthCanvas || !canvasWidth) return;
+          const point = canvasPointFromClient(event.clientX, event.clientY);
+          const branchPoint = constrainToBranch(point.x, point.y);
+          pointer.active = Boolean(branchPoint);
+          pointer.targetX = point.x;
+          pointer.targetY = branchPoint ? branchPoint.y : point.y;
+          if (!pointer.x || !pointer.y) {
+            pointer.x = pointer.targetX;
+            pointer.y = pointer.targetY;
+          }
+          pointer.lastClientX = event.clientX;
+          pointer.lastClientY = event.clientY;
+        });
+
+        hero.addEventListener('pointerleave', () => {
+          root.style.setProperty('--mx', '50%');
+          root.style.setProperty('--my', '54%');
+          root.style.setProperty('--px', '0');
+          root.style.setProperty('--py', '0');
+          pointer.active = false;
+        });
+
+        if (!window.matchMedia('(pointer: fine)').matches) {
+          let phase = 0;
+          const drift = () => {
+            phase += 0.006;
+            const rect = hero.getBoundingClientRect();
+            const x = rect.left + rect.width * (0.5 + Math.sin(phase) * 0.22);
+            const y = rect.top + rect.height * (0.52 + Math.cos(phase * 0.8) * 0.12);
+            setPointerFromClient(x, y);
+            if (growthCanvas && canvasWidth) {
+              const point = canvasPointFromClient(x, y);
+              const branchPoint = constrainToBranch(point.x, point.y);
+              pointer.active = Boolean(branchPoint);
+              pointer.targetX = point.x;
+              pointer.targetY = branchPoint ? branchPoint.y : point.y;
+              if (!pointer.x || !pointer.y) {
+                pointer.x = pointer.targetX;
+                pointer.y = pointer.targetY;
+              }
+            }
+            window.requestAnimationFrame(drift);
+          };
+          drift();
+        }
+      }
+
+      bootGrowthCanvas();
+
+      if (!layer || prefersReducedMotion) return;
+
+      const dropCount = Math.min(72, Math.max(34, Math.round(window.innerWidth / 18)));
+      const fragment = document.createDocumentFragment();
+
+      for (let index = 0; index < dropCount; index += 1) {
+        const drop = document.createElement('i');
+        drop.className = 'drop';
+        drop.style.setProperty('--x', Math.random() * 106 + '%');
+        drop.style.setProperty('--h', 18 + Math.random() * 46 + 'px');
+        drop.style.setProperty('--o', (0.14 + Math.random() * 0.42).toFixed(2));
+        drop.style.setProperty('--d', (2.4 + Math.random() * 4.8).toFixed(2) + 's');
+        drop.style.setProperty('--delay', (-Math.random() * 6).toFixed(2) + 's');
+        fragment.appendChild(drop);
+      }
+
+      layer.appendChild(fragment);
+    })();
+  </script>
+</body>
+</html>

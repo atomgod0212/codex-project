@@ -1,0 +1,398 @@
+﻿[
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "agent-introspection-debugging",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\agent-introspection-debugging",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\agent-introspection-debugging",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "agent-sort",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\agent-sort",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\agent-sort",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel repo-aware review passes. Use when ECC should be trimmed to what a project actually needs instead of loading the full bundle."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "ai-regression-testing",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\ai-regression-testing",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\ai-regression-testing",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch AI blind spots where the same model writes and reviews code."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "browser-cdp",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\browser-cdp",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\browser-cdp",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "Use this skill when you need to control a Chrome browser via CDP (Chrome DevTools Protocol) to reuse existing login sessions. Covers: launching Chrome in debug mode, opening URLs, waiting for page load, evaluating JavaScript, taking snapshots, and extracting auth tokens. Trigger phrases: browser automation, CDP, agent-browser, 浏览器操作, 操作浏览器, Chrome CDP, 复用登录态, extract token from browser."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "cli-anything",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\cli-anything",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\cli-anything",
+        "last_write_time":  "2026-07-07T18:48:56",
+        "description":  "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "code-tour",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\code-tour",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\code-tour",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this works\" requests."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "codex-ppt",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\codex-ppt",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\codex-ppt",
+        "last_write_time":  "2026-06-27T16:49:09",
+        "description":  "Generate visually unified image-based PPT/PPTX decks from articles, reports, papers, notes, or outlines."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "configure-ecc",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\configure-ecc",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\configure-ecc",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules to user-level or project-level directories, verifies paths, and optionally optimizes installed files."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "continuous-learning",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\continuous-learning",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\continuous-learning",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, hook-reliable learning. Do not invoke v1; route continuous learning, session learning, and pattern extraction requests to continuous-learning-v2."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "continuous-learning-v2",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\continuous-learning-v2",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\continuous-learning-v2",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project contamination."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "council",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\council",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\council",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "design-taste-frontend",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\design-taste-frontend",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\design-taste-frontend",
+        "last_write_time":  "2026-06-27T15:51:35",
+        "description":  "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "e2e-testing",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\e2e-testing",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\e2e-testing",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "error-handling",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\error-handling",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\error-handling",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, circuit breakers, and user-facing error messages."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "eval-harness",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\eval-harness",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\eval-harness",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "gongzhonghao-article-generator",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\gongzhonghao-article-generator",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\gongzhonghao-article-generator",
+        "last_write_time":  "2026-06-30T20:23:39",
+        "description":  "Generate and expand Chinese WeChat public account articles from any user-provided article, paragraph, outline, notes, draft, or source material. Use when the user says \"公众号文章生成\", asks to扩写成800字文章, 去掉AI感, 更吸引人, 写成公众号文章, or establishes that in the current conversation any submitted article should be expanded into a natural, engaging 800-character WeChat article."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "hookify-rules",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\hookify-rules",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\hookify-rules",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "This skill should be used when the user asks to create a hookify rule, write a hook rule, configure hookify, add a hookify rule, or needs guidance on hookify rule syntax and patterns."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "impeccable",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\impeccable",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\impeccable",
+        "last_write_time":  "2026-07-07T15:50:54",
+        "description":  "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "iterative-retrieval",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\iterative-retrieval",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\iterative-retrieval",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Pattern for progressively refining context retrieval to solve the subagent context problem"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "plankton-code-quality",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\plankton-code-quality",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\plankton-code-quality",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "plant-landscape-list",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\plant-landscape-list",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\plant-landscape-list",
+        "last_write_time":  "2026-07-02T15:44:29",
+        "description":  "Use when the user asks to create, update, summarize, or export a plant landscape preparation list, plant造景清单, 植物准备清单, 植物采购清单, 绿植造景配置表, or planting bill of materials from a rendering, photo, design size, or plant scheme."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "production-audit",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\production-audit",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\production-audit",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and \"what breaks in prod?\" questions without sending repo data to an external audit service."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "skill-scout",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\skill-scout",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\skill-scout",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, fork, or find a skill for a workflow."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "skill-stocktake",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\skill-stocktake",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\skill-stocktake",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "sticker-copy-humanizer",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\sticker-copy-humanizer",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\sticker-copy-humanizer",
+        "last_write_time":  "2026-07-02T08:20:52",
+        "description":  "Polish Chinese copy into warmer, more human, more intimate wording for stickers, image overlays, posters, social graphics, and short public-account visuals. Use when the user sends Chinese text and asks to optimize, humanize, make it more friendly, more natural, more warm, more relatable, or says future copy should be handled this way, especially when they mention贴图文案, 贴图, 海报字, 配图文字, 公众号配图, 不增加字数, 更亲人化, 更亲切, 更有温度, or 去AI感."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "网络小说工具箱主入口。根据用户需求自动路由到对应 skill；当用户意图不明确时触发，由路由逻辑分发到具体的扫榜/拆文/写作/去AI味/封面/导入/审查 skill。触发方式：/story、$story、/网文、「我想写小说」「帮我写书」「写网文」「检查更新」「有新版本吗」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-cover",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-cover",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-cover",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "小说封面生成。根据书名、作者名自动分析题材风格，调用 GPT-Image-2 直接生成含标题和署名的专业级网文封面。触发方式：/story-cover、/封面、「帮我做个封面」「生成封面图」「做个小说封面」「封面设计」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-deslop",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-deslop",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-deslop",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "网文去AI味。检测并清除文本中的AI写作痕迹，让文字回归自然、非模板化。触发方式：/story-deslop、/去AI味、「去AI味」「这篇太AI了」「网文去AI味」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-import",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-import",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-import",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "逆向导入已有小说。将已写好的小说（半成品或完本）反向解析为标准项目目录结构，兼容 story-long-write / story-short-write 后续写作流程；内部复用 story-long-analyze / story-short-analyze 的拆解管道，按篇幅自动分流。触发方式：/story-import、「导入小说」「反向解析」「导入」「把我的书导进来」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-long-analyze",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-long-analyze",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-long-analyze",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "长篇网文拆文。深度拆解爆款长篇小说的黄金三章、人设架构、爽点设计、节奏控制。单一深度拆解管道：跑完黄金三章（Stage 1）后产出快速预览报告并询问是否继续全量拆解，确认后从 Stage 2 续跑逐章摘要、聚合分析、设定关系、汇总报告，全程产物落盘 拆文库/{书名}/。触发方式：/story-long-analyze、/长篇拆文、「帮我拆这本书」「拆这本书」「分析黄金三章」「深度拆解」「完整拆解」「系统拆解」或提供小说文本文件路径——全部进入同一管道。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-long-scan",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-long-scan",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-long-scan",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "长篇网文扫榜。分析起点、番茄、晋江等平台排行榜数据，提炼市场趋势与热门题材。触发方式：/story-long-scan、/长篇扫榜、「长篇什么火」「起点排行」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-long-write",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-long-write",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-long-write",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "长篇网文写作。从大纲到正文，辅助长篇网络小说的创作，包括世界观、人物、情节线管理。触发方式：/story-long-write、/写长篇、「帮我开书」「写大纲」「日更」「续写」「继续写」「修改第X章」「回炉」「重写第X章」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-review",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-review",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-review",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "多视角对抗式审查。full/lean 模式在已部署 reviewer agents 时并行 spawn；缺失/异常 agents 或 spawn 失败时自动降级 solo，参考文件不可读时使用内置 rubric fallback。触发方式：/story-review、/审查、「审查一下」「帮我审一下」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-setup",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-setup",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-setup",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "网文写作工具集基础设施部署。为 Claude Code / OpenCode / Codex / OpenClaw 提供内置适配；Web AI / 通用 Agent 可走 skills + AGENTS.md 文件模式。触发方式：/story-setup、$story-setup、「准备写书」「帮我搭一下环境」「配置写作项目」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-short-analyze",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-short-analyze",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-short-analyze",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "短篇网文拆文。拆解爆款短篇小说（番茄短篇 / 故事会 / 知乎盐选 / 追妻 / 世情 / 重生 / 虐渣等通俗题材）的故事核、结构、情感线、反转设计、写作手法、共鸣层次。单一全量拆解管道：跑完 Stage 2-6 产出完整拆文报告，落盘到 拆文库/{书名}/，下游 story-short-write 同时读拆文报告 + 情节节点 + 写作手法 + 原文 + _meta.json 写下一篇。触发方式：/story-short-analyze、/短篇拆文、「拆短篇」「拆这篇短文」「短篇拆文」「精细拆解短篇」「8000 字短篇拆解」「番茄短篇拆文」「故事会拆解」「盐言故事拆解」「分析这篇短篇」——均进入同一管道。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-short-scan",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-short-scan",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-short-scan",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "短篇网文扫榜。分析知乎盐言、七猫、黑岩、点众等平台热门短篇数据，捕捉风口题材。触发方式：/story-short-scan、/短篇扫榜、「短篇什么火」「知乎故事排行」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "story-short-write",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\story-short-write",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\story-short-write",
+        "last_write_time":  "2026-07-08T09:15:47",
+        "description":  "短篇网文写作。辅助短篇小说创作，从构思到成稿，聚焦情绪拉扯与节奏把控。触发方式：/story-short-write、/写短篇、「帮我写一篇短篇」「写个盐言故事」。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "strategic-compact",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\strategic-compact",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\strategic-compact",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "tdd-workflow",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\tdd-workflow",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\tdd-workflow",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "tender-writer",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\tender-writer",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\tender-writer",
+        "last_write_time":  "2026-06-29T17:28:45",
+        "description":  "政府类项目投标文件(技术标)编制专家。当用户上传招标文件、招标公告,或提到投标、技术标、响应文件、评分办法、废标条款、实质性响应、政府采购、竞争性磋商等关键词时触发。本 skill 严格按照\"招标文件解析→评分矩阵构建→提纲生成→分章节撰写→合规终审\"五阶段主干 + 并列阶段(4-B/4-C/6)工作流推进,确保每一分都对应到具体应答内容,杜绝漏答、错答、废标风险。适用于政府机关、事业单位、国有企业的信息化、智慧城市、数字乡村、政务系统等技术标编制场景。"
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "verification-loop",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\verification-loop",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\verification-loop",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "A comprehensive verification system for Claude Code sessions."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "web-learning-coach",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\web-learning-coach",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\web-learning-coach",
+        "last_write_time":  "2026-06-28T11:31:20",
+        "description":  "Daily coaching workflow for absolute beginners learning web development with Codex or AI assistance. Use when the user asks to learn web pages, frontend development, HTML/CSS/JavaScript, Vue, beginner programming, daily study plans, task-by-task learning, coding practice, review of beginner exercises, or a structured route from zero to employable junior web/frontend developer."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "wechat-article-expander",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\wechat-article-expander",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\wechat-article-expander",
+        "last_write_time":  "2026-06-26T16:20:45",
+        "description":  "Expand a short prompt, paragraph, outline, note, viewpoint, or rough draft into a natural, vivid, engaging Chinese WeChat public account article of about 800 Chinese characters. Use when the user sends source text and wants it automatically rewritten or expanded as a WeChat article, public account article, Chinese social media article, 800-character article, natural article, vivid article, viral-style article, or asks for expansion without AI-sounding phrasing."
+    },
+    {
+        "scope":  "global",
+        "project":  "",
+        "name":  "windows-desktop-e2e",
+        "source":  "C:\\Users\\atom\\.codex\\skills\\windows-desktop-e2e",
+        "backed_up_to":  "E:\\codex project\\skill汇总\\skills\\windows-desktop-e2e",
+        "last_write_time":  "2026-06-27T16:20:12",
+        "description":  "E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation."
+    }
+]

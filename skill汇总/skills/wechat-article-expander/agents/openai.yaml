@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Article Expander"
+  short_description: "Expand short notes into natural Chinese public account articles"
+  default_prompt: "Use $wechat-article-expander to expand this paragraph into an engaging 800-character WeChat public account article."

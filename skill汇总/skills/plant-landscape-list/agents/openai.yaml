@@ -1,0 +1,4 @@
+interface:
+  display_name: "植物造景清单"
+  short_description: "按指定Excel版式生成植物造景内部植物准备清单。"
+  default_prompt: "Use $plant-landscape-list to create a plant landscape preparation list from a rendering and dimensions."

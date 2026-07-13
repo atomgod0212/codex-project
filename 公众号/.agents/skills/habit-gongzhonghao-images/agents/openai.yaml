@@ -1,0 +1,7 @@
+interface:
+  display_name: "习惯公众号图文"
+  short_description: "生成习惯类公众号标题、图片页和亲切短说明。"
+  default_prompt: "Use $habit-gongzhonghao-images to create a habit-themed WeChat public account image article package."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说续写规则"
+  short_description: "续写第七码头时使用的章节长度、确认流程和风格约束。"
+  default_prompt: "按本项目续写规则继续写下一章。"

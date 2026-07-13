@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页学习教练"
+  short_description: "为零基础网页开发学习者生成每日任务、代码练习、复盘和下一步计划。"
+  default_prompt: "用网页学习教练，从今天开始给我安排零基础网页开发学习任务。"

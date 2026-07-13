@@ -1,0 +1,4 @@
+interface:
+  display_name: "普通家庭省心吃饭指南"
+  short_description: "公众号家庭吃饭内容、菜单清单、私域和低价产品工作流"
+  default_prompt: "Use $family-meal-guide to plan practical WeChat content for ordinary family meals."

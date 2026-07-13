@@ -1,0 +1,21 @@
+{
+  "name": "atom\u4e2a\u4eba\u77e5\u8bc6\u5e93",
+  "space_id": "7660833291293002963",
+  "space_type": "team",
+  "visibility": "private",
+  "root_nodes": [
+    {
+      "title": "\u9996\u9875",
+      "node_token": "Z4eBwWq93iT45Wkwhv4cHthinpf",
+      "obj_type": "docx",
+      "obj_token": "CBgCdqClXo6HRPxVGe5cLIBZnXd"
+    }
+  ],
+  "cli": {
+    "profile": "cli_aada05abbc7b9be3",
+    "default_identity": "user",
+    "list_spaces": "lark-cli wiki +space-list --as user --page-all",
+    "list_root_nodes": "lark-cli wiki +node-list --as user --space-id 7660833291293002963 --page-all",
+    "get_home_node": "lark-cli wiki +node-get --as user --node-token Z4eBwWq93iT45Wkwhv4cHthinpf"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文文档去 AI 味"
+  short_description: "让中文文档更自然、具体、有人的语感。"
+  default_prompt: "使用 $document-humanizer 润色这份生成的中文文档：保留原意和事实，降低 AI 味，使表达自然具体。"

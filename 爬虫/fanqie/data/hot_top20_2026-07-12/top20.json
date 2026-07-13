@@ -1,0 +1,29 @@
+{
+  "captured_at": "2026-07-12T16:23:06+08:00",
+  "source": "https://fanqienovel.com/rank",
+  "scope": "番茄小说男频、女频全部公开分类阅读榜合并去重",
+  "method": "各分类取前20，按book_id去重，再按readers降序取前20",
+  "is_official_global_ranking": false,
+  "items": [
+    {"rank":1,"book_id":"7276384138653862966","title":"我不是戏神","author":"三九音域","readers":2578110,"words":4003607,"status":"已完结","url":"https://fanqienovel.com/page/7276384138653862966"},
+    {"rank":2,"book_id":"7143038691944959011","title":"十日终焉","author":"杀虫队队员","readers":2535626,"words":3201288,"status":"已完结","url":"https://fanqienovel.com/page/7143038691944959011"},
+    {"rank":3,"book_id":"7622205872550202430","title":"睁眼！太子爷的恶毒女友重生了","author":"檐上歌","readers":2273129,"words":502415,"status":"已完结","url":"https://fanqienovel.com/page/7622205872550202430"},
+    {"rank":4,"book_id":"6982529841564224526","title":"我在精神病院学斩神","author":"三九音域","readers":1845743,"words":4263654,"status":"已完结","url":"https://fanqienovel.com/page/6982529841564224526"},
+    {"rank":5,"book_id":"7361653460183288894","title":"游戏入侵：抢男女主机缘会上瘾诶","author":"猫不秃","readers":1662536,"words":3131285,"status":"已完结","url":"https://fanqienovel.com/page/7361653460183288894"},
+    {"rank":6,"book_id":"7590221243043826712","title":"这个游戏不对劲，我挖矿成神！","author":"道不易","readers":1646399,"words":1463728,"status":"连载中","url":"https://fanqienovel.com/page/7590221243043826712"},
+    {"rank":7,"book_id":"7504849932138859545","title":"时停起手，邪神也得给我跪下！","author":"六个葫芦","readers":1369667,"words":2108895,"status":"连载中","url":"https://fanqienovel.com/page/7504849932138859545"},
+    {"rank":8,"book_id":"7613410424586767385","title":"发配边关，罪妻开荒养出战神","author":"鎏漓","readers":1288068,"words":600267,"status":"连载中","url":"https://fanqienovel.com/page/7613410424586767385"},
+    {"rank":9,"book_id":"7046842344074644484","title":"皇家金牌县令","author":"板面王仔","readers":1239925,"words":2722526,"status":"已完结","url":"https://fanqienovel.com/page/7046842344074644484"},
+    {"rank":10,"book_id":"6883748331202284558","title":"惊鸿","author":"一夕烟雨","readers":1225224,"words":8961324,"status":"连载中","url":"https://fanqienovel.com/page/6883748331202284558"},
+    {"rank":11,"book_id":"7623581376586976281","title":"归国留洋水货？叫我芯片之父！","author":"这肉有毒","readers":1193303,"words":625962,"status":"连载中","url":"https://fanqienovel.com/page/7623581376586976281"},
+    {"rank":12,"book_id":"7592279900040465433","title":"我操作的少女正在成为旧日之主","author":"陷阵营营长","readers":1093525,"words":500545,"status":"连载中","url":"https://fanqienovel.com/page/7592279900040465433"},
+    {"rank":13,"book_id":"7326876174989134910","title":"天眼风水师","author":"道之光","readers":1081808,"words":1291079,"status":"已完结","url":"https://fanqienovel.com/page/7326876174989134910"},
+    {"rank":14,"book_id":"7623459019432152089","title":"我家世代提刀，到我这儿提笔了！","author":"牧野横舟","readers":1072466,"words":594627,"status":"连载中","url":"https://fanqienovel.com/page/7623459019432152089"},
+    {"rank":15,"book_id":"7256784068786785336","title":"诡舍","author":"夜来风雨声丶","readers":1029713,"words":2130838,"status":"已完结","url":"https://fanqienovel.com/page/7256784068786785336"},
+    {"rank":16,"book_id":"7138249318909086727","title":"天渊","author":"沐潇三生","readers":999443,"words":5878893,"status":"连载中","url":"https://fanqienovel.com/page/7138249318909086727"},
+    {"rank":17,"book_id":"7338034838672247833","title":"诸神愚戏","author":"一月九十秋","readers":960060,"words":3685610,"status":"已完结","url":"https://fanqienovel.com/page/7338034838672247833"},
+    {"rank":18,"book_id":"7602866445675940888","title":"精神小妹也要修机甲吗","author":"w子乌","readers":943894,"words":652257,"status":"连载中","url":"https://fanqienovel.com/page/7602866445675940888"},
+    {"rank":19,"book_id":"7342400869209492542","title":"癫，都癫，癫点好啊","author":"小盐子","readers":934610,"words":1318470,"status":"已完结","url":"https://fanqienovel.com/page/7342400869209492542"},
+    {"rank":20,"book_id":"7638115599318518846","title":"他的生理性喜欢","author":"媛壹","readers":907377,"words":345370,"status":"已完结","url":"https://fanqienovel.com/page/7638115599318518846"}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "贴图文案亲人化"
+  short_description: "把中文贴图文案润色得亲切自然且不明显增字"
+  default_prompt: "Use $sticker-copy-humanizer to make this Chinese sticker copy warmer, more human, and no longer than the original."
